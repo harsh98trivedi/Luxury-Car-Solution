@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no, shrink-to-fit=no">
+    <title>Request Quote | LuxuryCarSolution</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/sheryjs/dist/Shery.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.155.0/three.min.js"></script>
+    <script src="https://unpkg.com/sheryjs/dist/Shery.js"></script>
+</head>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="hero" style="height: 60vh; min-height: 500px;">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=2166" class="hero-bg" alt="Luxury Vehicle Request">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="label-accent">Itinerary</span>
+                    <h1>Request a Quote</h1>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container" style="max-width: 800px;">
+                <form id="quoteForm" onsubmit="event.preventDefault(); alert('Quote request submitted successfully! We will contact you shortly.');">
+                    <div class="form-group">
+                        <label class="label-accent">Contact Details</label>
+                        <input type="text" class="input-luxury" placeholder="Full Name" required>
+                    </div>
+                    
+                    <div class="grid-2" style="margin-bottom: 40px; gap: 40px;">
+                        <input type="email" class="input-luxury" placeholder="Email Address" required>
+                        <input type="tel" class="input-luxury" placeholder="Phone Number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="label-accent">Trip Information</label>
+                    </div>
+
+                    <div class="grid-2" style="margin-bottom: 40px; gap: 40px;">
+                        <input type="text" class="input-luxury" placeholder="Pickup Location (e.g. JFK)" required>
+                        <input type="text" class="input-luxury" placeholder="Drop-off Location" required>
+                    </div>
+
+                    <div class="grid-2" style="margin-bottom: 40px; gap: 40px;">
+                        <input type="date" class="input-luxury" required>
+                        <input type="time" class="input-luxury" required>
+                    </div>
+
+                    <div class="grid-2" style="margin-bottom: 40px; gap: 40px;">
+                        <div>
+                            <label class="label-accent" style="margin-bottom: 10px;">Vehicle Preference</label>
+                            <select class="input-luxury" style="padding-top: 10px;">
+                                <option>Mercedes S-Class (Sedan)</option>
+                                <option>Cadillac Escalade (SUV)</option>
+                                <option>Mercedes Sprinter (Van)</option>
+                            </select>
+                        </div>
+                        <div>
+                             <label class="label-accent" style="margin-bottom: 10px;">Passengers</label>
+                             <input type="number" class="input-luxury" placeholder="1" min="1" max="13" style="padding-top: 10px;">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea class="input-luxury" rows="3" placeholder="Special Requests (Child Seat, Meet & Greet, etc.)"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 40px;">Submit Request</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.155.0/three.min.js"></script>
+    <script src="https://unpkg.com/controlkit/bin/controlKit.min.js"></script>
+    <script src="https://unpkg.com/sheryjs/dist/Shery.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

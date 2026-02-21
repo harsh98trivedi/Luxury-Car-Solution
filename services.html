@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no, shrink-to-fit=no">
+    <title>Services | LuxuryCarSolution</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/sheryjs/dist/Shery.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.155.0/three.min.js"></script>
+    <script src="https://unpkg.com/sheryjs/dist/Shery.js"></script>
+</head>
+<body>
+    <div class="preloader">
+        <div class="loader-logo">LUXURY <span>CAR</span> SOLUTION</div>
+        <div class="loader-line-wrap">
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="hero">
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=2070" class="hero-bg" alt="Luxury Chauffeur Service">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="label-accent">Bespoke</span>
+                    <h1>Our Services</h1>
+                    <p>Tailored transportation solutions for every occasion, delivered with white-glove precision.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service 1: Airport -->
+        <section class="section">
+            <div class="container">
+                <div class="grid-2">
+                    <div style="display: flex; flex-direction: column; justify-content: center;">
+                        <span class="label-accent">01</span>
+                        <h2>Airport Transfers</h2>
+                        <div class="divider-gold"></div>
+                        <p>Experience a seamless transition from air to ground. We monitor all commercial and private flights to ensure your chauffeur is waiting for you at JFK, LGA, EWR, Teterboro, or ISP.</p>
+                        <ul class="service-list" style="margin-top: 20px; opacity: 0.9; list-style: none;">
+                            <li style="margin-bottom: 10px;">✓ Real-time Flight Monitoring</li>
+                            <li style="margin-bottom: 10px;">✓ Complimentary 60-Min Wait Time</li>
+                            <li style="margin-bottom: 10px;">✓ Meet & Greet Service Inside Terminal</li>
+                            <li style="margin-bottom: 10px;">✓ Luggage Assistance</li>
+                        </ul>
+                        <a href="book.html?service=airport" class="btn btn-outline" style="margin-top: 30px; align-self: start;">Book Transfer</a>
+                    </div>
+                    <div class="service-img-wrap" style="height: 500px; overflow: hidden;">
+                        <img src="https://images.unsplash.com/photo-1495430288918-03be19c7c485?q=80&w=2070" style="width: 100%; height: 100%; object-fit: cover;" alt="Airport Transfer Service">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service 2: Corporate -->
+        <section class="section section-bg-charcoal">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="service-img-wrap" style="height: 500px; overflow: hidden; order: 2;"> <!-- Swapped order visually via grid/flex if needed, or just HTML order -->
+                        <img src="https://www.europeanfinancialreview.com/wp-content/uploads/2022/04/Screen-Shot-2022-04-19-at-13.55.02.jpg" style="width: 100%; height: 100%; object-fit: cover;" alt="Executive Business Travel">
+                    </div>
+                    <div style="display: flex; flex-direction: column; justify-content: center; order: 1;">
+                        <span class="label-accent">02</span>
+                        <h2>Corporate Travel</h2>
+                        <div class="divider-gold"></div>
+                        <p>Efficiency moves businesses forward. Our corporate travel solutions provide a mobile office environment, ensuring productivity never pauses.</p>
+                        <ul class="service-list" style="margin-top: 20px; opacity: 0.9; list-style: none;">
+                            <li style="margin-bottom: 10px;">✓ Dedicated Account Management</li>
+                            <li style="margin-bottom: 10px;">✓ Wi-Fi & Privacy Partitions</li>
+                            <li style="margin-bottom: 10px;">✓ Monthly Reporting & Billing</li>
+                            <li style="margin-bottom: 10px;">✓ Multi-Vehicle Roadshow Logistics</li>
+                        </ul>
+                        <a href="corporate.html" class="btn btn-primary" style="margin-top: 30px; align-self: start;">Corporate Accounts</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service 3: Hourly -->
+        <section class="section">
+            <div class="container">
+                <div class="grid-2">
+                    <div style="display: flex; flex-direction: column; justify-content: center;">
+                        <span class="label-accent">03</span>
+                        <h2>Hourly As-Directed</h2>
+                        <div class="divider-gold"></div>
+                        <p>Enjoy the ultimate freedom. Your chauffeur and vehicle remain at your disposal for as long as you need, adapting to your schedule changes instantly.</p>
+                        <ul class="service-list" style="margin-top: 20px; opacity: 0.9; list-style: none;">
+                            <li style="margin-bottom: 10px;">✓ Flexible Itineraries</li>
+                            <li style="margin-bottom: 10px;">✓ Multiple Stops & Wait Time</li>
+                            <li style="margin-bottom: 10px;">✓ Shopping & Dining Trips</li>
+                            <li style="margin-bottom: 10px;">✓ NYC Night Out</li>
+                        </ul>
+                        <a href="book.html?service=hourly" class="btn btn-outline" style="margin-top: 30px; align-self: start;">Reserve Hourly</a>
+                    </div>
+                    <div class="service-img-wrap" style="height: 500px; overflow: hidden;">
+                        <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?q=80&w=2070" style="width: 100%; height: 100%; object-fit: cover;" alt="Chauffeur Waiting">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service 4: Events -->
+        <section class="section section-bg-charcoal">
+            <div class="container">
+                <div class="grid-2">
+                     <div class="service-img-wrap" style="height: 500px; overflow: hidden; order: 2;">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070" style="width: 100%; height: 100%; object-fit: cover;" alt="Luxury Wedding Vehicle">
+                    </div>
+                    <div style="display: flex; flex-direction: column; justify-content: center; order: 1;">
+                        <span class="label-accent">04</span>
+                        <h2>Weddings & Events</h2>
+                        <div class="divider-gold"></div>
+                        <p>Elegance for your most memorable moments. We coordinate logistics for weddings, galas, and red carpet events with style and grace.</p>
+                        <ul class="service-list" style="margin-top: 20px; opacity: 0.9; list-style: none;">
+                            <li style="margin-bottom: 10px;">✓ Bridal Party Transport</li>
+                            <li style="margin-bottom: 10px;">✓ Guest Shuttles (Sprinters)</li>
+                            <li style="margin-bottom: 10px;">✓ Red Carpet Arrivals</li>
+                            <li style="margin-bottom: 10px;">✓ On-site Coordinators Available</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary" style="margin-top: 30px; align-self: start;">Plan Your Event</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.155.0/three.min.js"></script>
+    <script src="https://unpkg.com/controlkit/bin/controlKit.min.js"></script>
+    <script src="https://unpkg.com/sheryjs/dist/Shery.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

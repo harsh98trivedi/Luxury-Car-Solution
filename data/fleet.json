@@ -1,0 +1,44 @@
+{
+  "fleet": [
+    {
+      "id": "s-class",
+      "name": "Mercedes S-Class",
+      "type": "Premium Sedan",
+      "description": "The pinnacle of executive luxury and comfort.",
+      "image": "https://images.pexels.com/photos/20123634/pexels-photo-20123634/free-photo-of-new-mercedes-benz-in-showroom.jpeg",
+      "passengers": 3,
+      "luggage": 3,
+      "price": 185
+    },
+    {
+      "id": "escalade",
+      "name": "Cadillac Escalade",
+      "type": "Executive SUV",
+      "description": "Commanding presence with spacious interiors.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/2021_Cadillac_Escalade_rear.jpg",
+      "passengers": 6,
+      "luggage": 6,
+      "price": 245
+    },
+    {
+      "id": "sprinter",
+      "name": "Mercedes Sprinter",
+      "type": "Luxury Van",
+      "description": "First-class group travel redefined.",
+      "image": "https://exoticsbythebay.co/cdn/shop/files/sprinter.jpg?v=1757609620&width=1500",
+      "passengers": 14,
+      "luggage": 14,
+      "price": 350
+    },
+    {
+       "id": "eqs",
+       "name": "Mercedes EQS",
+       "type": "Electric Luxury",
+       "description": "Silent, sustainable, and purely luxurious.",
+       "image": "https://live.staticflickr.com/65535/48819450588_8220888826_b.jpg",
+       "passengers": 3,
+       "luggage": 2,
+       "price": 200
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no, shrink-to-fit=no">
+    <title>Book Now | LuxuryCarSolution</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/sheryjs/dist/Shery.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.155.0/three.min.js"></script>
+    <script src="https://unpkg.com/sheryjs/dist/Shery.js"></script>
+</head>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="hero" style="height: 60vh; min-height: 500px;">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=2070" class="hero-bg" alt="Book Luxury Ride">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="label-accent">Instant Booking</span>
+                    <h1>Reserve Your Experience</h1>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container" style="max-width: 900px;">
+                <div style="background: rgba(255,255,255,0.02); padding: 40px; border: 1px solid var(--color-border);">
+                    <form id="bookingForm" onsubmit="event.preventDefault(); alert('Booking Confirmed! Reference #: LCS-8821');">
+                        <div class="grid-3" style="margin-bottom: 40px;">
+                            <div class="form-group">
+                                <label class="label-accent">Pickup Location</label>
+                                <input type="text" class="input-luxury" placeholder="Enter address or airport code" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="label-accent">Drop-off Location</label>
+                                <input type="text" class="input-luxury" placeholder="Enter destination" required>
+                            </div>
+                             <div class="form-group">
+                                <label class="label-accent">One Way / Hourly</label>
+                                <select class="input-luxury">
+                                    <option>One Way Transfer</option>
+                                    <option>Hourly Charter (3hr min)</option>
+                                    <option>Round Trip</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid-3" style="margin-bottom: 40px;">
+                            <div class="form-group">
+                                <label class="label-accent">Date</label>
+                                <input type="date" class="input-luxury" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="label-accent">Time</label>
+                                <input type="time" class="input-luxury" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="label-accent">Passengers</label>
+                                <input type="number" class="input-luxury" min="1" max="14" value="1" required>
+                            </div>
+                        </div>
+
+                        <div class="divider-gold"></div>
+
+                        <h3 style="margin-bottom: 30px;">Select Vehicle Class</h3>
+                        <div class="vehicle-options" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 40px;">
+                            <label style="cursor: pointer; border: 1px solid var(--color-border); padding: 20px; display: block; transition: 0.3s; border-color: var(--color-accent); background: rgba(198, 164, 92, 0.05);">
+                                <input type="radio" name="vehicle" value="Sedan" checked style="display: none;" onchange="updatePrice(185)">
+                                <h4>Premium Sedan</h4>
+                                <p style="font-size: 0.9rem;">Mercedes S-Class or Similar</p>
+                                <span class="label-accent">$185.00 est.</span>
+                            </label>
+                             <label style="cursor: pointer; border: 1px solid var(--color-border); padding: 20px; display: block; transition: 0.3s;">
+                                <input type="radio" name="vehicle" value="SUV" style="display: none;" onchange="updatePrice(245)">
+                                <h4>Executive SUV</h4>
+                                <p style="font-size: 0.9rem;">Cadillac Escalade ESV</p>
+                                <span class="label-accent">$245.00 est.</span>
+                            </label>
+                             <label style="cursor: pointer; border: 1px solid var(--color-border); padding: 20px; display: block; transition: 0.3s;">
+                                <input type="radio" name="vehicle" value="Van" style="display: none;" onchange="updatePrice(350)">
+                                <h4>Luxury Van</h4>
+                                <p style="font-size: 0.9rem;">Mercedes Sprinter</p>
+                                <span class="label-accent">$350.00 est.</span>
+                            </label>
+                        </div>
+
+                        <div style="background: rgba(198, 164, 92, 0.1); padding: 30px; text-align: center; margin-bottom: 40px;">
+                            <span class="label-accent">Estimated Total</span>
+                            <h2 id="totalPrice" style="margin: 10px 0;">$185.00</h2>
+                            <p style="font-size: 0.9rem;">Includes taxes and gratuity.</p>
+                        </div>
+
+                        <div class="grid-2" style="margin-bottom: 40px;">
+                             <input type="text" class="input-luxury" placeholder="Full Name" required>
+                             <input type="email" class="input-luxury" placeholder="Email Address" required>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.155.0/three.min.js"></script>
+    <script src="https://unpkg.com/controlkit/bin/controlKit.min.js"></script>
+    <script src="https://unpkg.com/sheryjs/dist/Shery.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script>
+        function updatePrice(price) {
+            document.getElementById('totalPrice').innerText = '$' + price.toFixed(2);
+            document.querySelectorAll('.vehicle-options label').forEach(label => {
+                label.style.borderColor = 'var(--color-border)';
+                label.style.background = 'transparent';
+            });
+            event.target.closest('label').style.borderColor = 'var(--color-accent)';
+            event.target.closest('label').style.background = 'rgba(198, 164, 92, 0.05)';
+        }
+    </script>
+</body>
+</html>

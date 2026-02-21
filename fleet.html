@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no, shrink-to-fit=no">
+    <title>Our Fleet | LuxuryCarSolution</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/sheryjs/dist/Shery.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.155.0/three.min.js"></script>
+    <script src="https://unpkg.com/sheryjs/dist/Shery.js"></script>
+</head>
+<body>
+    <div class="preloader">
+        <div class="loader-logo">LUXURY <span>CAR</span> SOLUTION</div>
+        <div class="loader-line-wrap">
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="hero" style="height: 60vh; min-height: 500px;">
+            <img src="https://images.pexels.com/photos/8425023/pexels-photo-8425023.jpeg" class="hero-bg" alt="Luxury Fleet Collection">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="label-accent">The Collection</span>
+                    <h1>Premium <br>Vehicles</h1>
+                    <div class="divider-gold" style="margin: 20px 0; max-width: 100px;"></div>
+                    <p>Discover our meticulously maintained fleet of latest-model luxury sedans, SUVs, and vans. Each vehicle is selected to provide the ultimate in comfort, safety, and style for your journey.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <!-- S-Class -->
+                <div class="fleet-card" style="margin-bottom: 120px;">
+                    <div class="fleet-img-wrap">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/MERCEDES-BENZ_S-CLASS_%28W222%29_China_%2819%29.jpg" alt="Mercedes-Benz S-Class Black">
+                    </div>
+                    <div class="grid-2" style="margin-top: 40px; align-items: start; gap: 40px;">
+                        <div>
+                            <h3>Mercedes-Benz S-Class</h3>
+                            <span class="label-accent">Flagship Sedan</span>
+                            <p>The ultimate expression of luxury transportation. Perfect for airport transfers and executive travel.</p>
+                            <a href="book.html?veh=sclass" class="btn btn-primary" style="margin-top: 20px;">Book This Vehicle</a>
+                        </div>
+                        <ul style="opacity: 0.8; line-height: 2; font-size: 1.1rem;">
+                            <li><strong>Passengers:</strong> 3 Max</li>
+                            <li><strong>Luggage:</strong> 2 Large Suitcases</li>
+                            <li><strong>Features:</strong> Reclining Seats, Ambient Lighting, Burmester Sound</li>
+                            <li><strong>Ideal For:</strong> Executive Transfers, Couples</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Escalade -->
+                <div class="fleet-card" style="margin-bottom: 120px;">
+                    <div class="fleet-img-wrap">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/2021_Cadillac_Escalade_ESV%2C_front_6.2.21.jpg" alt="Cadillac Escalade ESV Black">
+                    </div>
+                     <div class="grid-2" style="margin-top: 40px; align-items: start; gap: 40px;">
+                        <div>
+                            <h3>Cadillac Escalade ESV</h3>
+                            <span class="label-accent">Executive SUV</span>
+                            <p>The standard for spacious luxury. Imposing presence with ample room for groups and luggage.</p>
+                            <a href="book.html?veh=escalade" class="btn btn-primary" style="margin-top: 20px;">Book This Vehicle</a>
+                        </div>
+                        <ul style="opacity: 0.8; line-height: 2; font-size: 1.1rem;">
+                            <li><strong>Passengers:</strong> 6 Max</li>
+                            <li><strong>Luggage:</strong> 6 Large Suitcases</li>
+                            <li><strong>Features:</strong> Captain's Chairs, Privacy Glass, 4WD</li>
+                            <li><strong>Ideal For:</strong> Business Groups, Families, Roadshows</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Sprinter -->
+                <div class="fleet-card">
+                    <div class="fleet-img-wrap">
+                        <img src="https://thejetliner.com/jetliner-exterior-austin.png" alt="Mercedes-Benz Sprinter Van">
+                    </div>
+                     <div class="grid-2" style="margin-top: 40px; align-items: start; gap: 40px;">
+                        <div>
+                            <h3>Mercedes-Benz Sprinter</h3>
+                            <span class="label-accent">Executive Van</span>
+                            <p>First-class travel for larger groups. High ceilings and individual seating ensure maximum comfort.</p>
+                            <a href="book.html?veh=sprinter" class="btn btn-primary" style="margin-top: 20px;">Book This Vehicle</a>
+                        </div>
+                        <ul style="opacity: 0.8; line-height: 2; font-size: 1.1rem;">
+                            <li><strong>Passengers:</strong> 13 Max</li>
+                            <li><strong>Luggage:</strong> 13 Large Suitcases</li>
+                            <li><strong>Features:</strong> High Roof, Standing Room, PA System</li>
+                            <li><strong>Ideal For:</strong> Corporate Events, Wedding Parties</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.155.0/three.min.js"></script>
+    <script src="https://unpkg.com/controlkit/bin/controlKit.min.js"></script>
+    <script src="https://unpkg.com/sheryjs/dist/Shery.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
